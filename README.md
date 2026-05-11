@@ -53,11 +53,11 @@ The interactive dashboard includes:
 
  Study Hours vs Math Score
  -------------------------
-![Study vs Math](graphs/study_vs_math.png)
+![Study vs Math](graphs/study_vs_math_score.png)
 
  Study Hours vs Average Score
  ----------------------------
-![Study vs Average](graphs/study_vs_average.png)
+![Study vs Average](graphs/study_vs_average_score.png)
 
  Gender vs Average Score
  -----------------------
@@ -65,7 +65,7 @@ The interactive dashboard includes:
 
 Parent Education vs Performance
 ---------------------------------
-![Parent Education](graphs/parent_education_vs_score.png)
+![Parent Education](graphs/parent_education_vs_average_score.png)
 
 
  Conclusion
